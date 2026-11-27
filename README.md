@@ -39,7 +39,7 @@ The overlap between chunks ensures no context is lost at chunk boundaries. The s
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/yourusername/rag-document-qa.git
+git clone https://github.com/naneko111/rag-document-qa.git
 cd rag-document-qa
 ```
 
